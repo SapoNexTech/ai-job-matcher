@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Software Engineer - AI Agents",
+    "company": "Elip",
+    "location": "Gurugram",
+    "skills": ["Python", "FastAPI", "LLMs", "Tool Calling", "SQL", "Embeddings"],
+    "description": "Build LLM-powered agents that use tools, remember context, and run semantic search over a jobs index."
+  },
+  {
+    "id": 2,
+    "title": "Backend Python Developer",
+    "company": "FinTech Corp",
+    "location": "Bengaluru",
+    "skills": ["Python", "Django", "PostgreSQL", "Docker", "Redis"],
+    "description": "Develop scalable REST APIs, manage relational databases, and deploy microservices using Docker."
+  },
+  {
+    "id": 3,
+    "title": "Frontend React Developer",
+    "company": "PixelStudio",
+    "location": "Remote",
+    "skills": ["React", "TypeScript", "Tailwind CSS", "Next.js"],
+    "description": "Build responsive web interfaces and interactive dashboards using React and Next.js."
+  },
+  {
+    "id": 4,
+    "title": "AI / ML Engineer Intern",
+    "company": "DataMind Labs",
+    "location": "Noida",
+    "skills": ["Python", "Prompt Engineering", "RAG", "Vector Search", "FastAPI"],
+    "description": "Design retrieval-augmented generation pipelines, evaluate LLM outputs, and build semantic search APIs."
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity Analyst",
+    "company": "SecureNet",
+    "location": "Delhi",
+    "skills": ["Linux", "Network Security", "Burp Suite", "SIEM", "Python"],
+    "description": "Monitor security logs, perform vulnerability assessments, and secure web infrastructure."
+  }
+]
